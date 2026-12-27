@@ -156,16 +156,16 @@ export const NOISE_SELECTORS = [
 ];
 
 export const SUPPORTED_MODELS = {
-  'gemini-3.5-flash-lite': 'Gemini 3.5 Flash Lite',
-  'gemini-3.1-flash-lite': 'Gemini 3.1 Flash Lite',
+  'gemini-4-hydrogen': 'Gemini 4 Hydrogen',
+  'gemini-helium': 'Gemini Helium',
   'gemini-3.8-flash': 'Gemini 3.8 Flash',
   'gemini-3.6-flash': 'Gemini 3.6 Flash',
-  'gemini-2.5-pro': 'Gemini 2.5 Pro',
+  'gemini-3.5-flash-lite': 'Gemini 3.5 Flash Lite',
 } as const;
 
 export type SupportedModelId = keyof typeof SUPPORTED_MODELS;
 
-export const DEFAULT_MODEL: SupportedModelId = 'gemini-3.5-flash-lite';
+export const DEFAULT_MODEL: SupportedModelId = 'gemini-4-hydrogen';
 
 // Shown one at a time under the "Waiting for model response..." indicator.
 export const GENERAL_TIPS = [

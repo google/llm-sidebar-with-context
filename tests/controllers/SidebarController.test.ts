@@ -109,7 +109,7 @@ describe('SidebarController', () => {
 
     it('should load selected model from storage', async () => {
       vi.mocked(mockSyncStorage.get).mockImplementation(async (key) => {
-        if (key === StorageKeys.GEMINI_MODEL) return 'gemini-2.5-pro';
+        if (key === StorageKeys.GEMINI_MODEL) return 'gemini-helium';
         return undefined;
       });
 
@@ -118,7 +118,7 @@ describe('SidebarController', () => {
       const select = document.getElementById(
         'model-select',
       ) as HTMLSelectElement;
-      expect(select.value).toBe('gemini-2.5-pro');
+      expect(select.value).toBe('gemini-helium');
     });
 
     it('should use default model if none is found in storage', async () => {

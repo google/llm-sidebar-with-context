@@ -366,7 +366,7 @@ describe('BackgroundController', () => {
     });
 
     it('should not overwrite existing model choice on update', async () => {
-      vi.mocked(mockSyncStorage.get).mockResolvedValue('gemini-2.5-pro');
+      vi.mocked(mockSyncStorage.get).mockResolvedValue('gemini-helium');
 
       controller.start();
       const installListener = vi.mocked(chrome.runtime.onInstalled.addListener)

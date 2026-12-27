@@ -25,11 +25,11 @@ This Chrome Extension allows you to interact with Gemini, a local Ollama model, 
 - **Current Tab Sharing:** Toggle "Share Current Tab" (Eye icon) to dynamically include the active tab's content in your context as you browse.
 - **Three Providers:**
   - **Gemini:** Choose between several Gemini models:
-    - Gemini 3.5 Flash Lite (Default)
-    - Gemini 3.1 Flash Lite
+    - Gemini 4 Hydrogen (Default)
+    - Gemini Helium
     - Gemini 3.8 Flash
     - Gemini 3.6 Flash
-    - Gemini 2.5 Pro
+    - Gemini 3.5 Flash Lite
   - **Ollama:** Connect to a locally running [Ollama](https://ollama.com) server and chat with any model you have pulled. The extension lists the models available on your host and lets you test the connection before switching over.
   - **OpenRouter:** Connect to [OpenRouter](https://openrouter.ai) using your API key. Choose either the auto-updated top 5 weekly free models (alongside the `openrouter/free` router) or curate your own custom list from hundreds of available models.
 - **Privacy Focused:**
