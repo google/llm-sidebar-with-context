@@ -1,3 +1,18 @@
+# v1.8.0
+
+## Features
+
+**New Gemini Models:** Added `gemini-4-hydrogen` (**Gemini 4 Hydrogen**) and `gemini-helium` (**Gemini Helium**) to the model picker. **Gemini 4 Hydrogen** is now the default Gemini model.
+
+**Model Lineup Cleanup:** Retired `gemini-2.5-pro` and `gemini-3.1-flash-lite` from the supported Gemini model list. Existing users on retired models are migrated to the new default automatically on startup.
+
+## Maintenance
+
+**Dependency Updates:** Updated dependencies via `npm audit fix` to resolve security vulnerabilities.
+**Vitest Configuration:** Renamed `vitest.config.ts` to `vitest.config.mts` for native ESM config loader compatibility.
+
+**Full Changelog**: https://github.com/google/llm-sidebar-with-context/compare/v1.7.2...v1.8.0
+
 # v1.7.2
 
 ## Changes
